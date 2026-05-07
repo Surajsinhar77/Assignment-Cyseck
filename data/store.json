@@ -1,0 +1,128 @@
+{
+  "employees": [
+    {
+      "id": "emp_aisha",
+      "name": "Aisha Khan",
+      "email": "aisha.khan@cyseck.test",
+      "department": "Engineering",
+      "title": "Engineering Manager",
+      "isAdmin": true
+    },
+    {
+      "id": "emp_daniel",
+      "name": "Daniel Park",
+      "email": "daniel.park@cyseck.test",
+      "department": "Platform",
+      "title": "Senior Backend Engineer",
+      "isAdmin": false
+    },
+    {
+      "id": "emp_maya",
+      "name": "Maya Iyer",
+      "email": "maya.iyer@cyseck.test",
+      "department": "Design",
+      "title": "Product Designer",
+      "isAdmin": false
+    },
+    {
+      "id": "emp_priya",
+      "name": "Priya Nair",
+      "email": "priya.nair@cyseck.test",
+      "department": "Product",
+      "title": "Product Manager",
+      "isAdmin": false
+    },
+    {
+      "id": "emp_omar",
+      "name": "Omar Hassan",
+      "email": "omar.hassan@cyseck.test",
+      "department": "Quality",
+      "title": "QA Engineer",
+      "isAdmin": false
+    },
+    {
+      "id": "emp_lina",
+      "name": "Lina Torres",
+      "email": "lina.torres@cyseck.test",
+      "department": "Engineering",
+      "title": "Frontend Engineer",
+      "isAdmin": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev_daniel_q2",
+      "title": "Q2 2026 Performance Review",
+      "cycle": "Q2 2026",
+      "revieweeId": "emp_daniel",
+      "dueDate": "2026-05-18",
+      "status": "Open",
+      "summary": "Focus on system ownership, delivery consistency, and mentoring impact."
+    },
+    {
+      "id": "rev_maya_q2",
+      "title": "Q2 2026 Performance Review",
+      "cycle": "Q2 2026",
+      "revieweeId": "emp_maya",
+      "dueDate": "2026-05-22",
+      "status": "Open",
+      "summary": "Gather cross-functional feedback on collaboration, UX quality, and initiative."
+    },
+    {
+      "id": "rev_omar_q1",
+      "title": "Q1 2026 Performance Review",
+      "cycle": "Q1 2026",
+      "revieweeId": "emp_omar",
+      "dueDate": "2026-04-30",
+      "status": "Closed",
+      "summary": "Closed review retained to demonstrate submitted feedback history."
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asn_daniel_lina",
+      "reviewId": "rev_daniel_q2",
+      "reviewerId": "emp_lina",
+      "relation": "Peer",
+      "rating": 4,
+      "feedback": "Daniel is reliable during releases and gives clear context when incidents happen. I would love to see him delegate more implementation details during larger projects.",
+      "submittedAt": "2026-05-04T09:30:00.000Z"
+    },
+    {
+      "id": "asn_daniel_priya",
+      "reviewId": "rev_daniel_q2",
+      "reviewerId": "emp_priya",
+      "relation": "Cross-functional Partner",
+      "rating": null,
+      "feedback": "",
+      "submittedAt": null
+    },
+    {
+      "id": "asn_maya_aisha",
+      "reviewId": "rev_maya_q2",
+      "reviewerId": "emp_aisha",
+      "relation": "Manager",
+      "rating": 5,
+      "feedback": "Maya consistently raises the product bar and brings structure to ambiguous problems. Her design reviews are thoughtful and well-documented.",
+      "submittedAt": "2026-05-03T14:10:00.000Z"
+    },
+    {
+      "id": "asn_maya_priya",
+      "reviewId": "rev_maya_q2",
+      "reviewerId": "emp_priya",
+      "relation": "Product Partner",
+      "rating": null,
+      "feedback": "",
+      "submittedAt": null
+    },
+    {
+      "id": "asn_omar_daniel",
+      "reviewId": "rev_omar_q1",
+      "reviewerId": "emp_daniel",
+      "relation": "Peer",
+      "rating": 4,
+      "feedback": "Omar helped us tighten our regression coverage and surfaced flaky tests early. His bug reports are especially actionable.",
+      "submittedAt": "2026-04-25T11:45:00.000Z"
+    }
+  ]
+}
